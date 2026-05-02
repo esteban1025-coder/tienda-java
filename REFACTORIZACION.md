@@ -24,3 +24,4 @@
 ## Criterio 2 completado — reglas SonarLint configuradas
 ## Criterio 3 completado — reglas SonarLint configuradas
 ## Criterio 4 completado — reglas SonarLint configuradas
+## Criterio 5 completado — reglas SonarLint configuradas
