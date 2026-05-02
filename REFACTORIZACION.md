@@ -20,3 +20,5 @@
 - Línea 42: BUG — cambiar == por .equals() en buscarProducto
 - Línea 53: BUG — cambiar == por .equals() en buscarCliente
 - Líneas 40-55: EXTRACT METHOD — unificar buscarProducto y buscarCliente
+
+## Criterio 2 completado — reglas SonarLint configuradas
