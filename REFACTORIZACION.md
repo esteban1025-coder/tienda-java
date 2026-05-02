@@ -22,3 +22,4 @@
 - Líneas 40-55: EXTRACT METHOD — unificar buscarProducto y buscarCliente
 
 ## Criterio 2 completado — reglas SonarLint configuradas
+## Criterio 3 completado — reglas SonarLint configuradas
