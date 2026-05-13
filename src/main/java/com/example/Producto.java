@@ -130,15 +130,15 @@ public class Producto {
      */
     public String generarEtiqueta() {
         String separador = "===================";
-        String categoria = precio > PRECIO_PREMIUM ? "PREMIUM" : "ESTANDAR";
-        String stock     = cantidad > 0
+        String tipoCategoria = precio > PRECIO_PREMIUM ? "PREMIUM" : "ESTANDAR";
+        String stock         = cantidad > 0
                 ? "STOCK: Disponible (" + cantidad + " uds)"
                 : "STOCK: Agotado";
 
         return separador + "\n" +
-               "PRODUCTO: "  + nombre   + "\n" +
-               "PRECIO: "    + precio   + " EUR\n" +
-               "CATEGORIA: " + categoria + "\n" +
+               "PRODUCTO: "  + nombre        + "\n" +
+               "PRECIO: "    + precio        + " EUR\n" +
+               "CATEGORIA: " + tipoCategoria + "\n" +
                stock + "\n" +
                separador;
     }

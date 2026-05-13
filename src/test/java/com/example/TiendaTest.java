@@ -15,7 +15,7 @@ import org.junit.jupiter.api.Test;
     private Cliente clienteVip;
 
     @BeforeEach
-     void setUp() {
+    public void setUp() {
         tienda = new Tienda("MiTienda");
         producto1 = new Producto("Laptop", 800.0, 5, "electronica");
         producto2 = new Producto("Raton", 25.0, 0, "electronica");
